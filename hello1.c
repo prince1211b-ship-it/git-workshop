@@ -1,10 +1,10 @@
 #include<stdio.h>
 int main()
 {
-int age;
-printf("enter the age");
-scanf("%d",&age);
-printf("your age is %d",age);
+
+printf("hello world");
+
+
 
 return 0;
 }
